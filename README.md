@@ -1,5 +1,9 @@
 # smart-traffic-junction-controller
 
+## Traffic Light System Demonstration
+
+Watch the demonstration video:
+[▶ Watch Traffic Light Demonstration](https://drive.google.com/file/d/1cxBxovEy-hN8HG5LwIqJHAkZ9w0DiX3Z/view?usp=sharing)
 
 The Smart Traffic Junction Controller is an embedded systems project that implements an automated four-way traffic light control system using an Arduino Uno based on the ATmega328P microcontroller.
 
